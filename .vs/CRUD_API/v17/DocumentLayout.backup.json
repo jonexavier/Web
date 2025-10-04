@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Practice Programs\\CRUD_API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0243BEAD-1158-4898-962C-897F2940FBD6}|CRUD_API.csproj|c:\\practice programs\\crud_api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0243BEAD-1158-4898-962C-897F2940FBD6}|CRUD_API.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0243BEAD-1158-4898-962C-897F2940FBD6}|CRUD_API.csproj|c:\\practice programs\\crud_api\\dal\\adddbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0243BEAD-1158-4898-962C-897F2940FBD6}|CRUD_API.csproj|solutionrelative:dal\\adddbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0243BEAD-1158-4898-962C-897F2940FBD6}|CRUD_API.csproj|c:\\practice programs\\crud_api\\controllers\\employee_detailscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0243BEAD-1158-4898-962C-897F2940FBD6}|CRUD_API.csproj|solutionrelative:controllers\\employee_detailscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0243BEAD-1158-4898-962C-897F2940FBD6}|CRUD_API.csproj|c:\\practice programs\\crud_api\\models\\empdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0243BEAD-1158-4898-962C-897F2940FBD6}|CRUD_API.csproj|solutionrelative:models\\empdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0243BEAD-1158-4898-962C-897F2940FBD6}|CRUD_API.csproj|c:\\practice programs\\crud_api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{0243BEAD-1158-4898-962C-897F2940FBD6}|CRUD_API.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AddDbContext.cs",
+              "DocumentMoniker": "C:\\Practice Programs\\CRUD_API\\DAL\\AddDbContext.cs",
+              "RelativeDocumentMoniker": "DAL\\AddDbContext.cs",
+              "ToolTip": "C:\\Practice Programs\\CRUD_API\\DAL\\AddDbContext.cs",
+              "RelativeToolTip": "DAL\\AddDbContext.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAqwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T13:48:19.01Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Employee_DetailsController.cs",
+              "DocumentMoniker": "C:\\Practice Programs\\CRUD_API\\Controllers\\Employee_DetailsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\Employee_DetailsController.cs",
+              "ToolTip": "C:\\Practice Programs\\CRUD_API\\Controllers\\Employee_DetailsController.cs",
+              "RelativeToolTip": "Controllers\\Employee_DetailsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T13:47:02.46Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Practice Programs\\CRUD_API\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Practice Programs\\CRUD_API\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwBoAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T13:35:38.302Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmpDetails.cs",
+              "DocumentMoniker": "C:\\Practice Programs\\CRUD_API\\Models\\EmpDetails.cs",
+              "RelativeDocumentMoniker": "Models\\EmpDetails.cs",
+              "ToolTip": "C:\\Practice Programs\\CRUD_API\\Models\\EmpDetails.cs",
+              "RelativeToolTip": "Models\\EmpDetails.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAAAgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-01T13:42:27.408Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Practice Programs\\CRUD_API\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Practice Programs\\CRUD_API\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-01T13:36:58.235Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
